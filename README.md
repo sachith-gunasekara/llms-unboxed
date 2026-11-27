@@ -4,11 +4,12 @@ Lab notebooks for a 3-hour session on transformers, LLMs, agents and harnesses a
 
 | Lab | What you do | Open |
 |---|---|---|
+| 0 · Opening demo | The same Gemini model with and without a harness (presenter runs this) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sachith-gunasekara/llms-unboxed/blob/main/demo_harness.ipynb) |
 | 1 · Attention | Compute attention by hand, ask GPT-2 for its next token, find the head that links “it” to “animal” | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sachith-gunasekara/llms-unboxed/blob/main/lab1_attention.ipynb) |
 | 2 · Sampling | Temperature roulette and top-p with GPT-2 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sachith-gunasekara/llms-unboxed/blob/main/lab2_sampling.ipynb) |
 | 3 · Agents | Build a 30-line agent with Gemini, break it with prompt injection, fix it with a harness, test an LLM judge | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sachith-gunasekara/llms-unboxed/blob/main/lab3_agent.ipynb) |
 
-Lab 3 needs a free Gemini API key from aistudio.google.com/apikey.
+The opening demo and Lab 3 need a free Gemini API key from aistudio.google.com/apikey.
 
 ## Try these too
 - Transformer Explainer: https://poloclub.github.io/transformer-explainer/
